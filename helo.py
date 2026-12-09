@@ -13,3 +13,9 @@ my_name = input(" na name eanti")
 print(my_name)
 my_age = input("na age eanti")
 print(my_age)
+
+if int(my_age) > 18:
+    print("ninnu peddoni!")
+else:
+    print("ninnu chindoni!")
+    
