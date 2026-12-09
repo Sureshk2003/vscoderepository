@@ -18,4 +18,6 @@ if int(my_age) > 18:
     print("ninnu peddoni!")
 else:
     print("ninnu chindoni!")
+for i in range(6):
+    print("ninnu rakesh")
     
