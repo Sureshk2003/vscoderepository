@@ -1,4 +1,4 @@
-print("helo ninnu python code rastunnu")
+print("helo ninnu github rastunnu")
 print("na peru suresh ninnu python code rastunu ")
 name = "suresh"
 print(name)
